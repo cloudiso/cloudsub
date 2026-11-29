@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - fish
+- name: 🇧🇬 BG 01 - fish
   type: vless
-  server: 172.64.88.98
-  port: 443
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  servername: packs.plumstatic.com
   network: ws
   ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome
+    path: /ws
     headers:
-      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
+      Host: 213.183.53.49
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - fish
+  - 🇧🇬 BG 01 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - fish
+  - 🇧🇬 BG 01 - fish
 rules:
 - MATCH,PROXIES

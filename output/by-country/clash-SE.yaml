@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - fish
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 02 - fish
   type: vmess
   server: 62.93.166.184
@@ -25,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇸🇪 SE 03 - fish
   type: vmess
   server: 62.93.166.184
@@ -36,19 +32,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 04 - fish
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 05 - fish
+- name: 🇸🇪 SE 04 - fish
   type: vless
   server: ws.dhafhdtjdti.site
   port: 2053
@@ -62,6 +47,17 @@ proxies:
     path: /
     headers:
       Host: ws.dhafhdtjdti.site
+- name: 🇸🇪 SE 05 - fish
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 06 - fish
   type: vless
   server: ws.dhafhdtjdti.site
@@ -88,12 +84,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 08 - fish
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 09 - fish
   type: vmess
   server: 62.93.166.184
@@ -106,17 +106,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 10 - fish
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 11 - fish
   type: vless
   server: 5.178.109.174
   port: 14430
@@ -144,7 +133,6 @@ proxy-groups:
   - 🇸🇪 SE 08 - fish
   - 🇸🇪 SE 09 - fish
   - 🇸🇪 SE 10 - fish
-  - 🇸🇪 SE 11 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -160,6 +148,5 @@ proxy-groups:
   - 🇸🇪 SE 08 - fish
   - 🇸🇪 SE 09 - fish
   - 🇸🇪 SE 10 - fish
-  - 🇸🇪 SE 11 - fish
 rules:
 - MATCH,PROXIES
