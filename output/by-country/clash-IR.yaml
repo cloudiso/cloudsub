@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - fish
   type: vmess
-  server: Ir.wbzo.ir
+  server: ir.wbzo.ir
   port: 2030
   uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
   alterId: 0
@@ -24,6 +24,16 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇮🇷 IR 03 - fish
+  type: vmess
+  server: 109.94.164.74
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +41,7 @@ proxy-groups:
   - AUTO
   - 🇮🇷 IR 01 - fish
   - 🇮🇷 IR 02 - fish
+  - 🇮🇷 IR 03 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -38,5 +49,6 @@ proxy-groups:
   proxies:
   - 🇮🇷 IR 01 - fish
   - 🇮🇷 IR 02 - fish
+  - 🇮🇷 IR 03 - fish
 rules:
 - MATCH,PROXIES

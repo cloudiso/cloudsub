@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - fish
-  type: ss
-  server: 27.124.5.86
-  port: 8388
-  cipher: 2022-blake3-aes-256-gcm
-  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - fish
   type: vmess
   server: 47.244.120.197
   port: 44867
@@ -26,14 +19,32 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - fish
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - fish
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - fish
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - fish
+  type: ss
+  server: 27.124.5.86
+  port: 8388
+  cipher: 2022-blake3-aes-256-gcm
+  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - fish
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -45,9 +56,48 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: ''
     headers:
       Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - fish
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - fish
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - fish
+  type: ss
+  server: 27.124.5.86
+  port: 8388
+  cipher: 2022-blake3-aes-256-gcm
+  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +107,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - fish
   - 🇭🇰 中国香港 (Hong Kong) 03 - fish
   - 🇭🇰 中国香港 (Hong Kong) 04 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 05 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 06 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 07 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 08 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +120,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - fish
   - 🇭🇰 中国香港 (Hong Kong) 03 - fish
   - 🇭🇰 中国香港 (Hong Kong) 04 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 05 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 06 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 07 - fish
+  - 🇭🇰 中国香港 (Hong Kong) 08 - fish
 rules:
 - MATCH,PROXIES
