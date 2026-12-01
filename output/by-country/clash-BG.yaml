@@ -32,62 +32,6 @@ proxies:
     path: /ws
     headers:
       Host: 213.183.53.49
-- name: 🇧🇬 BG 03 - fish
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: packs.plumstatic.com
-- name: 🇧🇬 BG 04 - fish
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: 213.183.53.49
-- name: 🇧🇬 BG 05 - fish
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: 213.183.53.49
-- name: 🇧🇬 BG 06 - fish
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: 213.183.53.49
 proxy-groups:
 - name: PROXIES
   type: select
@@ -95,10 +39,6 @@ proxy-groups:
   - AUTO
   - 🇧🇬 BG 01 - fish
   - 🇧🇬 BG 02 - fish
-  - 🇧🇬 BG 03 - fish
-  - 🇧🇬 BG 04 - fish
-  - 🇧🇬 BG 05 - fish
-  - 🇧🇬 BG 06 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,9 +46,5 @@ proxy-groups:
   proxies:
   - 🇧🇬 BG 01 - fish
   - 🇧🇬 BG 02 - fish
-  - 🇧🇬 BG 03 - fish
-  - 🇧🇬 BG 04 - fish
-  - 🇧🇬 BG 05 - fish
-  - 🇧🇬 BG 06 - fish
 rules:
 - MATCH,PROXIES
