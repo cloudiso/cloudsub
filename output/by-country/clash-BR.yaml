@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇧🇷 BR 03 - fish
   type: vmess
   server: 103.88.232.55
@@ -36,21 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇧🇷 BR 04 - fish
-  type: vless
-  server: platform109.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: platform109.halalkhor.info
-- name: 🇧🇷 BR 05 - fish
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -60,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,7 +57,6 @@ proxy-groups:
   - 🇧🇷 BR 02 - fish
   - 🇧🇷 BR 03 - fish
   - 🇧🇷 BR 04 - fish
-  - 🇧🇷 BR 05 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,6 +66,5 @@ proxy-groups:
   - 🇧🇷 BR 02 - fish
   - 🇧🇷 BR 03 - fish
   - 🇧🇷 BR 04 - fish
-  - 🇧🇷 BR 05 - fish
 rules:
 - MATCH,PROXIES
