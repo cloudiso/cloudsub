@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - fish
   type: vless
-  server: 104.19.33.25
+  server: 104.18.37.127
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,7 +20,92 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - fish
   type: vless
-  server: 162.159.254.3
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 03 - fish
+  type: vless
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🌐 其他地区 (Other) 04 - fish
+  type: vless
+  server: 104.26.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 05 - fish
+  type: vless
+  server: 104.18.32.47
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 06 - fish
+  type: vmess
+  server: continent-urw-caribbean-respective.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: continent-urw-caribbean-respective.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: continent-urw-caribbean-respective.trycloudflare.com
+- name: 🌐 其他地区 (Other) 07 - fish
+  type: vless
+  server: 104.17.210.74
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 08 - fish
+  type: vless
+  server: 104.24.31.89
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -39,6 +124,12 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - fish
   - 🌐 其他地区 (Other) 02 - fish
+  - 🌐 其他地区 (Other) 03 - fish
+  - 🌐 其他地区 (Other) 04 - fish
+  - 🌐 其他地区 (Other) 05 - fish
+  - 🌐 其他地区 (Other) 06 - fish
+  - 🌐 其他地区 (Other) 07 - fish
+  - 🌐 其他地区 (Other) 08 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +137,11 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - fish
   - 🌐 其他地区 (Other) 02 - fish
+  - 🌐 其他地区 (Other) 03 - fish
+  - 🌐 其他地区 (Other) 04 - fish
+  - 🌐 其他地区 (Other) 05 - fish
+  - 🌐 其他地区 (Other) 06 - fish
+  - 🌐 其他地区 (Other) 07 - fish
+  - 🌐 其他地区 (Other) 08 - fish
 rules:
 - MATCH,PROXIES
