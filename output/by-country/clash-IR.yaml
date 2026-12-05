@@ -5,15 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - fish
-  type: vmess
-  server: fw.amazingworld.cfd
-  port: 2087
-  uuid: 7f3829ae-01c3-47f6-a98b-27e892669167
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: gery.dimoby.ir
+  port: 80
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /WEbSOCKLET
+    headers:
+      Host: gery.dimoby.ir
 proxy-groups:
 - name: PROXIES
   type: select
