@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - fish",
+        "🇯🇵 日本 (Japan) 02 (家宽) - fish",
+        "🇳🇱 荷兰 (Netherlands) 03 (家宽) - fish",
+        "🇺🇸 美国 (United States) 04 (家宽) - fish",
+        "🇩🇪 德国 (Germany) 05 (家宽) - fish"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - fish",
+        "🇯🇵 日本 (Japan) 02 (家宽) - fish",
+        "🇳🇱 荷兰 (Netherlands) 03 (家宽) - fish",
+        "🇺🇸 美国 (United States) 04 (家宽) - fish",
+        "🇩🇪 德国 (Germany) 05 (家宽) - fish"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

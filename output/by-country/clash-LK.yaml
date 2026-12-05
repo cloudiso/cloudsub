@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - fish
   type: vless
-  server: 172.64.146.66
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,7 +19,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 02 - fish
   type: vless
-  server: 104.18.30.133
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,7 +32,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - fish
   type: vless
-  server: 104.18.33.45
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -45,7 +45,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 04 - fish
   type: vless
-  server: 104.18.41.190
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,7 +58,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - fish
   type: vless
-  server: 104.18.32.47
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - fish
   type: vless
-  server: 104.18.30.133
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,7 +84,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - fish
   type: vless
-  server: 172.64.146.66
+  server: 8.6.112.4
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -97,7 +97,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 08 - fish
   type: vless
-  server: 104.18.37.228
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -110,7 +110,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 09 - fish
   type: vless
-  server: 172.64.155.209
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -123,7 +123,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 10 - fish
   type: vless
-  server: 104.18.30.133
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -136,7 +136,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 11 - fish
   type: vless
-  server: support.zoom.us
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -149,7 +149,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 12 - fish
   type: vless
-  server: support.zoom.us
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -162,7 +162,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 13 - fish
   type: vless
-  server: support.zoom.us
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -175,7 +175,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 14 - fish
   type: vless
-  server: 170.114.46.6
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -188,7 +188,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 15 - fish
   type: vless
-  server: 104.18.37.228
+  server: 104.18.33.45
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -201,7 +201,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 16 - fish
   type: vless
-  server: 170.114.45.6
+  server: 172.64.155.209
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -214,7 +214,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 17 - fish
   type: vless
-  server: 172.64.155.209
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -227,7 +227,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 18 - fish
   type: vless
-  server: 104.16.148.244
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -240,7 +240,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 19 - fish
   type: vless
-  server: 8.6.112.4
+  server: 172.64.146.66
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -253,7 +253,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 20 - fish
   type: vless
-  server: 104.18.33.45
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -266,7 +266,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 21 - fish
   type: vless
-  server: 170.114.45.6
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -279,7 +279,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 22 - fish
   type: vless
-  server: 8.6.112.86
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -318,7 +318,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 25 - fish
   type: vless
-  server: 104.18.32.47
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -331,7 +331,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 26 - fish
   type: vless
-  server: 104.18.30.133
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -344,7 +344,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 27 - fish
   type: vless
-  server: 188.114.98.0
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -357,70 +357,18 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 28 - fish
   type: vless
-  server: Support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
+    path: /
     headers:
-      Host: LK-FREE.crazyhearthacker.store
+      Host: free.nadun.store
 - name: 🇱🇰 LK 29 - fish
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 30 - fish
-  type: vless
-  server: 104.18.41.190
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 31 - fish
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
-    headers:
-      Host: lk-free.crazyhearthacker.store
-- name: 🇱🇰 LK 32 - fish
-  type: vless
-  server: 170.114.46.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 33 - fish
   type: vless
   server: 104.18.37.228
   port: 8080
@@ -433,6 +381,97 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 30 - fish
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 31 - fish
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 32 - fish
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 33 - fish
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 34 - fish
+  type: vless
+  server: Support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: LK-FREE.crazyhearthacker.store
+- name: 🇱🇰 LK 35 - fish
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 36 - fish
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
 proxy-groups:
 - name: PROXIES
   type: select
@@ -471,6 +510,9 @@ proxy-groups:
   - 🇱🇰 LK 31 - fish
   - 🇱🇰 LK 32 - fish
   - 🇱🇰 LK 33 - fish
+  - 🇱🇰 LK 34 - fish
+  - 🇱🇰 LK 35 - fish
+  - 🇱🇰 LK 36 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -509,5 +551,8 @@ proxy-groups:
   - 🇱🇰 LK 31 - fish
   - 🇱🇰 LK 32 - fish
   - 🇱🇰 LK 33 - fish
+  - 🇱🇰 LK 34 - fish
+  - 🇱🇰 LK 35 - fish
+  - 🇱🇰 LK 36 - fish
 rules:
 - MATCH,PROXIES
