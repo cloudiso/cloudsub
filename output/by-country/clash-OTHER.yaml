@@ -6,279 +6,33 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - fish
   type: vless
-  server: 172.64.149.65
+  server: data.plumstatic.com
   port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  servername: data.plumstatic.com
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+      Host: data.plumstatic.com
 - name: 🌐 其他地区 (Other) 02 - fish
   type: vless
-  server: 104.21.73.135
+  server: 104.21.74.169
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  servername: net-v.bitfabric.cam
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /c97ad0fae176
     headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+      Host: net-v.bitfabric.cam
 - name: 🌐 其他地区 (Other) 03 - fish
-  type: vless
-  server: 172.64.147.154
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-- name: 🌐 其他地区 (Other) 04 - fish
-  type: vless
-  server: 104.27.124.133
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
-  network: ws
-  ws-opts:
-    path: /api/ws
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: 🌐 其他地区 (Other) 05 - fish
-  type: vless
-  server: 104.21.14.232
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: 🌐 其他地区 (Other) 06 - fish
-  type: vless
-  server: 162.159.228.255
-  port: 443
-  uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-- name: 🌐 其他地区 (Other) 07 - fish
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🌐 其他地区 (Other) 08 - fish
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 09 - fish
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🌐 其他地区 (Other) 10 - fish
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 11 - fish
-  type: vless
-  server: 104.21.52.198
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gemini.mrparazit.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 12 - fish
-  type: vless
-  server: 104.18.41.190
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 13 - fish
-  type: vless
-  server: kozel.cc.cd
-  port: 443
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kozel.cc.cd
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317fp=chromefp=chrome
-    headers:
-      Host: kozel.cc.cd
-- name: 🌐 其他地区 (Other) 14 - fish
-  type: vless
-  server: 188.114.99.137
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 🌐 其他地区 (Other) 15 - fish
-  type: vless
-  server: 172.67.160.192
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: 🌐 其他地区 (Other) 16 - fish
-  type: vless
-  server: 104.19.229.21
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 17 - fish
-  type: vless
-  server: 104.27.110.37
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
-  network: ws
-  ws-opts:
-    path: /api/ws
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: 🌐 其他地区 (Other) 18 - fish
-  type: vless
-  server: 172.67.160.192
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/103.101.153.32:443
-    headers:
-      Host: nuclear.us.kg
-- name: 🌐 其他地区 (Other) 19 - fish
-  type: vless
-  server: 8.6.112.4
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 20 - fish
-  type: vless
-  server: 172.67.145.14
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
-  network: ws
-  ws-opts:
-    path: /api/ws
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: 🌐 其他地区 (Other) 21 - fish
   type: vless
   server: 172.67.203.93
   port: 443
@@ -292,20 +46,20 @@ proxies:
     path: /
     headers:
       Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 22 - fish
+- name: 🌐 其他地区 (Other) 04 - fish
   type: vless
-  server: 172.64.155.163
+  server: 104.21.52.198
   port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
-    path: /?ed
+    path: /
     headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+      Host: gemini.mrparazit.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -315,24 +69,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - fish
   - 🌐 其他地区 (Other) 03 - fish
   - 🌐 其他地区 (Other) 04 - fish
-  - 🌐 其他地区 (Other) 05 - fish
-  - 🌐 其他地区 (Other) 06 - fish
-  - 🌐 其他地区 (Other) 07 - fish
-  - 🌐 其他地区 (Other) 08 - fish
-  - 🌐 其他地区 (Other) 09 - fish
-  - 🌐 其他地区 (Other) 10 - fish
-  - 🌐 其他地区 (Other) 11 - fish
-  - 🌐 其他地区 (Other) 12 - fish
-  - 🌐 其他地区 (Other) 13 - fish
-  - 🌐 其他地区 (Other) 14 - fish
-  - 🌐 其他地区 (Other) 15 - fish
-  - 🌐 其他地区 (Other) 16 - fish
-  - 🌐 其他地区 (Other) 17 - fish
-  - 🌐 其他地区 (Other) 18 - fish
-  - 🌐 其他地区 (Other) 19 - fish
-  - 🌐 其他地区 (Other) 20 - fish
-  - 🌐 其他地区 (Other) 21 - fish
-  - 🌐 其他地区 (Other) 22 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -342,23 +78,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - fish
   - 🌐 其他地区 (Other) 03 - fish
   - 🌐 其他地区 (Other) 04 - fish
-  - 🌐 其他地区 (Other) 05 - fish
-  - 🌐 其他地区 (Other) 06 - fish
-  - 🌐 其他地区 (Other) 07 - fish
-  - 🌐 其他地区 (Other) 08 - fish
-  - 🌐 其他地区 (Other) 09 - fish
-  - 🌐 其他地区 (Other) 10 - fish
-  - 🌐 其他地区 (Other) 11 - fish
-  - 🌐 其他地区 (Other) 12 - fish
-  - 🌐 其他地区 (Other) 13 - fish
-  - 🌐 其他地区 (Other) 14 - fish
-  - 🌐 其他地区 (Other) 15 - fish
-  - 🌐 其他地区 (Other) 16 - fish
-  - 🌐 其他地区 (Other) 17 - fish
-  - 🌐 其他地区 (Other) 18 - fish
-  - 🌐 其他地区 (Other) 19 - fish
-  - 🌐 其他地区 (Other) 20 - fish
-  - 🌐 其他地区 (Other) 21 - fish
-  - 🌐 其他地区 (Other) 22 - fish
 rules:
 - MATCH,PROXIES
