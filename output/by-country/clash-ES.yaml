@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: ios
 - name: 🇪🇸 西班牙 (Spain) 02 - fish
   type: vless
   server: 212.227.235.66
@@ -37,10 +37,10 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 04 - fish
   type: ss
-  server: 108.181.121.178
+  server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  password: qItG8SueYQcP
   udp: true
 proxy-groups:
 - name: PROXIES
