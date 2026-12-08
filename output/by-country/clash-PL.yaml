@@ -24,29 +24,14 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - fish
   type: vless
-  server: 45.92.143.22
+  server: 144.31.171.12
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - fish
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 05 - fish
   type: vless
   server: 144.31.171.20
   port: 443
@@ -64,7 +49,6 @@ proxy-groups:
   - 🇵🇱 PL 02 - fish
   - 🇵🇱 PL 03 - fish
   - 🇵🇱 PL 04 - fish
-  - 🇵🇱 PL 05 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,6 +58,5 @@ proxy-groups:
   - 🇵🇱 PL 02 - fish
   - 🇵🇱 PL 03 - fish
   - 🇵🇱 PL 04 - fish
-  - 🇵🇱 PL 05 - fish
 rules:
 - MATCH,PROXIES
