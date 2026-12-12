@@ -33,9 +33,9 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - fish
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -45,6 +45,54 @@ proxies:
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 06 - fish
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - fish
+  type: vless
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 08 - fish
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 09 - fish
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 10 - fish
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
@@ -59,6 +107,11 @@ proxy-groups:
   - 🇵🇱 PL 03 - fish
   - 🇵🇱 PL 04 - fish
   - 🇵🇱 PL 05 - fish
+  - 🇵🇱 PL 06 - fish
+  - 🇵🇱 PL 07 - fish
+  - 🇵🇱 PL 08 - fish
+  - 🇵🇱 PL 09 - fish
+  - 🇵🇱 PL 10 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +122,10 @@ proxy-groups:
   - 🇵🇱 PL 03 - fish
   - 🇵🇱 PL 04 - fish
   - 🇵🇱 PL 05 - fish
+  - 🇵🇱 PL 06 - fish
+  - 🇵🇱 PL 07 - fish
+  - 🇵🇱 PL 08 - fish
+  - 🇵🇱 PL 09 - fish
+  - 🇵🇱 PL 10 - fish
 rules:
 - MATCH,PROXIES
