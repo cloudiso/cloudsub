@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 02 - fish
   type: vmess
   server: 154.47.19.225
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 04 - fish
   type: vmess
   server: 154.47.19.225
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 06 - fish
   type: vmess
   server: 154.47.19.225
@@ -99,6 +99,20 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
+- name: 🇦🇹 AT 10 - fish
+  type: ss
+  server: leviko-at8730.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 11 - fish
+  type: ss
+  server: 193.106.222.179
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -113,6 +127,8 @@ proxy-groups:
   - 🇦🇹 AT 07 - fish
   - 🇦🇹 AT 08 - fish
   - 🇦🇹 AT 09 - fish
+  - 🇦🇹 AT 10 - fish
+  - 🇦🇹 AT 11 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -127,5 +143,7 @@ proxy-groups:
   - 🇦🇹 AT 07 - fish
   - 🇦🇹 AT 08 - fish
   - 🇦🇹 AT 09 - fish
+  - 🇦🇹 AT 10 - fish
+  - 🇦🇹 AT 11 - fish
 rules:
 - MATCH,PROXIES
