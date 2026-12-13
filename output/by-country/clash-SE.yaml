@@ -5,45 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - fish
-  type: vless
-  server: 177.3.209.36
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: se3.mmgse.dynv6.net
-  network: ws
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
-- name: 🇸🇪 SE 02 - fish
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 03 - fish
-  type: vless
-  server: 177.3.209.36
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: se3.mmgse.dynv6.net
-  network: ws
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
-- name: 🇸🇪 SE 04 - fish
   type: vmess
   server: 138.199.55.230
   port: 1270
@@ -54,9 +15,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 05 - fish
+- name: 🇸🇪 SE 02 - fish
   type: vmess
-  server: 62.93.166.184
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 03 - fish
+  type: vmess
+  server: 138.199.55.230
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,28 +37,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 06 - fish
+- name: 🇸🇪 SE 04 - fish
+  type: vless
+  server: 193.23.200.158
+  port: 443
+  uuid: 04d3fe60-e711-45b4-8193-44cbde0e0c4f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: violetranger.cleanfoodshop.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 193.23.200.158
+- name: 🇸🇪 SE 05 - fish
   type: ss
   server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 07 - fish
-  type: vless
-  server: 153.56.228.241
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: random
-- name: 🇸🇪 SE 08 - fish
+- name: 🇸🇪 SE 06 - fish
   type: vmess
-  server: 62.93.166.184
+  server: 138.199.55.230
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -95,7 +69,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 09 - fish
+- name: 🇸🇪 SE 07 - fish
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -106,9 +80,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 10 - fish
+- name: 🇸🇪 SE 08 - fish
   type: vless
-  server: 153.56.228.241
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: se3.mmgse.dynv6.net
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
+- name: 🇸🇪 SE 09 - fish
+  type: vless
+  server: 136.148.214.36
   port: 443
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
@@ -117,7 +105,86 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
   servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇸🇪 SE 10 - fish
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 11 - fish
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 12 - fish
+  type: vless
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: se3.mmgse.dynv6.net
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
+- name: 🇸🇪 SE 13 - fish
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 14 - fish
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 15 - fish
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 16 - fish
+  type: vless
+  server: 193.23.200.158
+  port: 443
+  uuid: 04d3fe60-e711-45b4-8193-44cbde0e0c4f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: violetranger.cleanfoodshop.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 193.23.200.158
 proxy-groups:
 - name: PROXIES
   type: select
@@ -133,6 +200,12 @@ proxy-groups:
   - 🇸🇪 SE 08 - fish
   - 🇸🇪 SE 09 - fish
   - 🇸🇪 SE 10 - fish
+  - 🇸🇪 SE 11 - fish
+  - 🇸🇪 SE 12 - fish
+  - 🇸🇪 SE 13 - fish
+  - 🇸🇪 SE 14 - fish
+  - 🇸🇪 SE 15 - fish
+  - 🇸🇪 SE 16 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -148,5 +221,11 @@ proxy-groups:
   - 🇸🇪 SE 08 - fish
   - 🇸🇪 SE 09 - fish
   - 🇸🇪 SE 10 - fish
+  - 🇸🇪 SE 11 - fish
+  - 🇸🇪 SE 12 - fish
+  - 🇸🇪 SE 13 - fish
+  - 🇸🇪 SE 14 - fish
+  - 🇸🇪 SE 15 - fish
+  - 🇸🇪 SE 16 - fish
 rules:
 - MATCH,PROXIES
