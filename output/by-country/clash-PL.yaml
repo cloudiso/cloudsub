@@ -6,13 +6,16 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - fish
   type: vless
-  server: 144.31.171.20
+  server: 45.92.143.22
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇵🇱 PL 02 - fish
   type: vless
   server: 144.31.171.20
@@ -24,16 +27,13 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - fish
   type: vless
-  server: 3642abt.pl4.hopnode.icu
+  server: 144.31.171.12
   port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.hopnode.icu
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - fish
   type: vless
   server: 144.31.171.12
@@ -45,16 +45,13 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - fish
   type: vless
-  server: 84.75.64.155
+  server: 144.31.171.20
   port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.hopnode.icu
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 06 - fish
   type: vless
   server: 144.31.171.12
@@ -66,6 +63,15 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 07 - fish
   type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - fish
+  type: vless
   server: 144.31.171.1
   port: 443
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
@@ -73,11 +79,89 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - fish
+- name: 🇵🇱 PL 09 - fish
+  type: vless
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇵🇱 PL 10 - fish
+  type: vless
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 11 - fish
   type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 12 - fish
+  type: vless
+  server: 3642abt.pl4.hopnode.icu
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 13 - fish
+  type: vless
+  server: 3642abt.pl4.hopnode.icu
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 14 - fish
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 15 - fish
+  type: vless
+  server: 84.75.64.155
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 16 - fish
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
@@ -95,6 +179,14 @@ proxy-groups:
   - 🇵🇱 PL 06 - fish
   - 🇵🇱 PL 07 - fish
   - 🇵🇱 PL 08 - fish
+  - 🇵🇱 PL 09 - fish
+  - 🇵🇱 PL 10 - fish
+  - 🇵🇱 PL 11 - fish
+  - 🇵🇱 PL 12 - fish
+  - 🇵🇱 PL 13 - fish
+  - 🇵🇱 PL 14 - fish
+  - 🇵🇱 PL 15 - fish
+  - 🇵🇱 PL 16 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -108,5 +200,13 @@ proxy-groups:
   - 🇵🇱 PL 06 - fish
   - 🇵🇱 PL 07 - fish
   - 🇵🇱 PL 08 - fish
+  - 🇵🇱 PL 09 - fish
+  - 🇵🇱 PL 10 - fish
+  - 🇵🇱 PL 11 - fish
+  - 🇵🇱 PL 12 - fish
+  - 🇵🇱 PL 13 - fish
+  - 🇵🇱 PL 14 - fish
+  - 🇵🇱 PL 15 - fish
+  - 🇵🇱 PL 16 - fish
 rules:
 - MATCH,PROXIES
