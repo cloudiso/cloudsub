@@ -6,14 +6,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 NP 01 - fish"
+        "🇳🇵 NP 01 - fish",
+        "🇳🇵 NP 02 - fish",
+        "🇳🇵 NP 03 - fish",
+        "🇳🇵 NP 04 - fish",
+        "🇳🇵 NP 05 - fish",
+        "🇳🇵 NP 06 - fish",
+        "🇳🇵 NP 07 - fish",
+        "🇳🇵 NP 08 - fish"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 NP 01 - fish"
+        "🇳🇵 NP 01 - fish",
+        "🇳🇵 NP 02 - fish",
+        "🇳🇵 NP 03 - fish",
+        "🇳🇵 NP 04 - fish",
+        "🇳🇵 NP 05 - fish",
+        "🇳🇵 NP 06 - fish",
+        "🇳🇵 NP 07 - fish",
+        "🇳🇵 NP 08 - fish"
       ],
       "url": "https://www.google.com/generate_204"
     },

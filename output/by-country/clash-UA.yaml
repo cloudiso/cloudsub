@@ -6,14 +6,7 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - fish
   type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 02 - fish
-  type: ss
-  server: 185.164.175.81
+  server: 178.94.237.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -24,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇦 UA 01 - fish
-  - 🇺🇦 UA 02 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇦 UA 01 - fish
-  - 🇺🇦 UA 02 - fish
 rules:
 - MATCH,PROXIES

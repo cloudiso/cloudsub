@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - fish
   type: vmess
-  server: 82.152.192.110
+  server: 195.86.42.144
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +28,139 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 03 - fish
   type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 04 - fish
+  type: vmess
   server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 05 - fish
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 06 - fish
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 07 - fish
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - fish
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 09 - fish
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 10 - fish
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 11 - fish
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 12 - fish
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 13 - fish
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 14 - fish
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 15 - fish
+  type: vmess
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -45,6 +177,18 @@ proxy-groups:
   - 🇧🇪 BE 01 - fish
   - 🇧🇪 BE 02 - fish
   - 🇧🇪 BE 03 - fish
+  - 🇧🇪 BE 04 - fish
+  - 🇧🇪 BE 05 - fish
+  - 🇧🇪 BE 06 - fish
+  - 🇧🇪 BE 07 - fish
+  - 🇧🇪 BE 08 - fish
+  - 🇧🇪 BE 09 - fish
+  - 🇧🇪 BE 10 - fish
+  - 🇧🇪 BE 11 - fish
+  - 🇧🇪 BE 12 - fish
+  - 🇧🇪 BE 13 - fish
+  - 🇧🇪 BE 14 - fish
+  - 🇧🇪 BE 15 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +197,17 @@ proxy-groups:
   - 🇧🇪 BE 01 - fish
   - 🇧🇪 BE 02 - fish
   - 🇧🇪 BE 03 - fish
+  - 🇧🇪 BE 04 - fish
+  - 🇧🇪 BE 05 - fish
+  - 🇧🇪 BE 06 - fish
+  - 🇧🇪 BE 07 - fish
+  - 🇧🇪 BE 08 - fish
+  - 🇧🇪 BE 09 - fish
+  - 🇧🇪 BE 10 - fish
+  - 🇧🇪 BE 11 - fish
+  - 🇧🇪 BE 12 - fish
+  - 🇧🇪 BE 13 - fish
+  - 🇧🇪 BE 14 - fish
+  - 🇧🇪 BE 15 - fish
 rules:
 - MATCH,PROXIES
