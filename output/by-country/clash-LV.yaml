@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - fish
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,93 +17,16 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 02 - fish
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.15
+  servername: ''
 - name: 🇱🇻 LV 03 - fish
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 04 - fish
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 05 - fish
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 06 - fish
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 07 - fish
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 08 - fish
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - fish
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 10 - fish
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -122,13 +45,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - fish
   - 🇱🇻 LV 02 - fish
   - 🇱🇻 LV 03 - fish
-  - 🇱🇻 LV 04 - fish
-  - 🇱🇻 LV 05 - fish
-  - 🇱🇻 LV 06 - fish
-  - 🇱🇻 LV 07 - fish
-  - 🇱🇻 LV 08 - fish
-  - 🇱🇻 LV 09 - fish
-  - 🇱🇻 LV 10 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,12 +53,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - fish
   - 🇱🇻 LV 02 - fish
   - 🇱🇻 LV 03 - fish
-  - 🇱🇻 LV 04 - fish
-  - 🇱🇻 LV 05 - fish
-  - 🇱🇻 LV 06 - fish
-  - 🇱🇻 LV 07 - fish
-  - 🇱🇻 LV 08 - fish
-  - 🇱🇻 LV 09 - fish
-  - 🇱🇻 LV 10 - fish
 rules:
 - MATCH,PROXIES

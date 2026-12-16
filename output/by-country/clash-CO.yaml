@@ -4,9 +4,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇬 BG 01 - fish
+- name: 🇨🇴 CO 01 - fish
   type: vmess
-  server: 82.22.99.6
+  server: 78.105.114.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.6
-- name: 🇧🇬 BG 02 - fish
+  servername: 78.105.114.15
+- name: 🇨🇴 CO 02 - fish
   type: vmess
-  server: 82.22.99.6
+  server: 78.105.114.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,10 +25,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.6
-- name: 🇧🇬 BG 03 - fish
+  servername: 78.105.114.15
+- name: 🇨🇴 CO 03 - fish
   type: vmess
-  server: 82.22.99.6
+  server: 78.105.114.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,22 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.6
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇬 BG 01 - fish
-  - 🇧🇬 BG 02 - fish
-  - 🇧🇬 BG 03 - fish
+  - 🇨🇴 CO 01 - fish
+  - 🇨🇴 CO 02 - fish
+  - 🇨🇴 CO 03 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 BG 01 - fish
-  - 🇧🇬 BG 02 - fish
-  - 🇧🇬 BG 03 - fish
+  - 🇨🇴 CO 01 - fish
+  - 🇨🇴 CO 02 - fish
+  - 🇨🇴 CO 03 - fish
 rules:
 - MATCH,PROXIES
