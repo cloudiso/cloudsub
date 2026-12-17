@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - fish
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -60,8 +60,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - fish
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - fish
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,17 +77,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - fish
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.200.6
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - fish
   type: vmess
   server: 136.176.200.6
@@ -104,19 +100,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - fish
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - fish
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -127,8 +119,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - fish
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -138,7 +130,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - fish
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -146,7 +138,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.15
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - fish
   type: vmess
   server: 136.176.200.6
@@ -157,30 +149,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.6
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 15 - fish
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 16 - fish
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 17 - fish
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -191,9 +168,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 17 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 18 - fish
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -212,7 +200,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 136.176.200.6
 - name: 🇹🇼 中国台湾 (Taiwan) 20 - fish
   type: vmess
   server: 136.176.200.6
@@ -223,14 +211,106 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 136.176.200.6
 - name: 🇹🇼 中国台湾 (Taiwan) 21 - fish
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 22 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 23 - fish
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 24 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 25 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 26 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 27 - fish
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 28 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 29 - fish
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -257,6 +337,14 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 19 - fish
   - 🇹🇼 中国台湾 (Taiwan) 20 - fish
   - 🇹🇼 中国台湾 (Taiwan) 21 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 22 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 23 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 24 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 25 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 26 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 27 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 28 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 29 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -283,5 +371,13 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 19 - fish
   - 🇹🇼 中国台湾 (Taiwan) 20 - fish
   - 🇹🇼 中国台湾 (Taiwan) 21 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 22 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 23 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 24 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 25 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 26 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 27 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 28 - fish
+  - 🇹🇼 中国台湾 (Taiwan) 29 - fish
 rules:
 - MATCH,PROXIES
