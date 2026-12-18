@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.241.36.15
+  servername: ''
 - name: 🇳🇿 NZ 02 - fish
   type: vmess
   server: 151.241.36.15
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.241.36.15
 - name: 🇳🇿 NZ 03 - fish
   type: vmess
   server: 62.93.164.113

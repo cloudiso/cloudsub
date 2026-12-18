@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - fish
   type: vless
-  server: 104.17.3.81
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 02 - fish
-  type: vless
-  server: 104.21.0.1
+  server: 104.16.10.9
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -32,35 +18,17 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - fish
-  type: vless
-  server: cf.877774.xyz
-  port: 443
-  uuid: 4c6f143f-21df-3ac5-8ef0-385000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: plain.d346dgss.workers.dev
-  network: ws
-  ws-opts:
-    path: /sync
-    headers:
-      Host: plain.d346dgss.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - fish
-  - 🌐 其他地区 (Other) 02 - fish
-  - 🌐 其他地区 (Other) 03 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - fish
-  - 🌐 其他地区 (Other) 02 - fish
-  - 🌐 其他地区 (Other) 03 - fish
 rules:
 - MATCH,PROXIES
