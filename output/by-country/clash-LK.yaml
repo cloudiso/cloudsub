@@ -5,41 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - fish
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 02 - fish
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 03 - fish
-  type: vless
-  server: 104.26.12.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 04 - fish
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -52,20 +17,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 05 - fish
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 06 - fish
+- name: 🇱🇰 LK 02 - fish
   type: vless
-  server: 104.18.20.69
+  server: 104.24.196.20
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -76,6 +30,52 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 03 - fish
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 04 - fish
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 05 - fish
+  type: vless
+  server: 104.26.12.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 06 - fish
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 07 - fish
   type: vmess
   server: 158.173.246.98
@@ -88,16 +88,18 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 08 - fish
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.20.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 09 - fish
   type: vmess
   server: 158.173.246.98
@@ -110,18 +112,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 10 - fish
-  type: vless
-  server: 172.67.75.172
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+  servername: ''
 - name: 🇱🇰 LK 11 - fish
   type: vmess
   server: 158.173.246.98
@@ -145,19 +145,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 13 - fish
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 14 - fish
   type: vless
-  server: 104.24.196.20
+  server: 172.67.75.172
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -186,7 +175,6 @@ proxy-groups:
   - 🇱🇰 LK 11 - fish
   - 🇱🇰 LK 12 - fish
   - 🇱🇰 LK 13 - fish
-  - 🇱🇰 LK 14 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -205,6 +193,5 @@ proxy-groups:
   - 🇱🇰 LK 11 - fish
   - 🇱🇰 LK 12 - fish
   - 🇱🇰 LK 13 - fish
-  - 🇱🇰 LK 14 - fish
 rules:
 - MATCH,PROXIES

@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 05 - fish
   type: vmess
   server: 87.229.48.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06 - fish
   type: vmess
   server: 87.229.48.6
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 07 - fish
   type: vmess
   server: 87.229.48.6
@@ -102,8 +102,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 10 - fish
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 11 - fish
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -129,6 +140,7 @@ proxy-groups:
   - 🇮🇩 ID 08 - fish
   - 🇮🇩 ID 09 - fish
   - 🇮🇩 ID 10 - fish
+  - 🇮🇩 ID 11 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -144,5 +156,6 @@ proxy-groups:
   - 🇮🇩 ID 08 - fish
   - 🇮🇩 ID 09 - fish
   - 🇮🇩 ID 10 - fish
+  - 🇮🇩 ID 11 - fish
 rules:
 - MATCH,PROXIES
