@@ -39,7 +39,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 04 - fish
   type: vmess
-  server: 87.82.206.8
+  server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.8
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 05 - fish
   type: vmess
   server: 87.82.206.8
@@ -61,7 +61,7 @@ proxies:
   servername: 87.82.206.8
 - name: 🇱🇻 LV 06 - fish
   type: vmess
-  server: 87.82.206.17
+  server: 87.82.206.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 87.82.206.8
 - name: 🇱🇻 LV 07 - fish
   type: vmess
   server: 87.82.206.8
