@@ -17,17 +17,6 @@ proxies:
   servername: 84.75.165.6
 - name: 🇳🇴 NO 02 - fish
   type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 03 - fish
-  type: vmess
   server: 82.40.51.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,6 +26,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇴 NO 03 - fish
+  type: vmess
+  server: 84.75.165.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 04 - fish
+  type: ss
+  server: 82.40.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇴 NO 05 - fish
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 06 - fish
+  type: vmess
+  server: 84.75.165.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +74,9 @@ proxy-groups:
   - 🇳🇴 NO 01 - fish
   - 🇳🇴 NO 02 - fish
   - 🇳🇴 NO 03 - fish
+  - 🇳🇴 NO 04 - fish
+  - 🇳🇴 NO 05 - fish
+  - 🇳🇴 NO 06 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +85,8 @@ proxy-groups:
   - 🇳🇴 NO 01 - fish
   - 🇳🇴 NO 02 - fish
   - 🇳🇴 NO 03 - fish
+  - 🇳🇴 NO 04 - fish
+  - 🇳🇴 NO 05 - fish
+  - 🇳🇴 NO 06 - fish
 rules:
 - MATCH,PROXIES
