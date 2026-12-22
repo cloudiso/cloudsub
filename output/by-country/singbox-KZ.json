@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - fish",
-        "🇻🇳 VN 02 (家宽) - fish"
+        "🇰🇿 KZ 01 - fish",
+        "🇰🇿 KZ 02 - fish"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - fish",
-        "🇻🇳 VN 02 (家宽) - fish"
+        "🇰🇿 KZ 01 - fish",
+        "🇰🇿 KZ 02 - fish"
       ],
       "url": "https://www.google.com/generate_204"
     },

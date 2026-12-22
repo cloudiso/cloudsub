@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇯 TJ 01 - fish
   type: vmess
-  server: 186.241.190.17
+  server: 186.241.190.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 186.241.190.8
 - name: 🇹🇯 TJ 02 - fish
   type: vmess
   server: 186.241.190.6
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇯 TJ 03 - fish
   type: vmess
   server: 186.241.190.17
@@ -39,17 +39,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇯 TJ 04 - fish
   type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇯 TJ 05 - fish
-  type: vmess
   server: 186.241.190.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,6 +48,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇯 TJ 05 - fish
+  type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇹🇯 TJ 06 - fish
   type: vmess
   server: 186.241.190.6
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇯 TJ 07 - fish
   type: vmess
   server: 186.241.190.6
@@ -91,14 +91,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.8
-- name: 🇹🇯 TJ 09 - fish
-  type: ss
-  server: 186.241.190.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -112,7 +105,6 @@ proxy-groups:
   - 🇹🇯 TJ 06 - fish
   - 🇹🇯 TJ 07 - fish
   - 🇹🇯 TJ 08 - fish
-  - 🇹🇯 TJ 09 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -126,6 +118,5 @@ proxy-groups:
   - 🇹🇯 TJ 06 - fish
   - 🇹🇯 TJ 07 - fish
   - 🇹🇯 TJ 08 - fish
-  - 🇹🇯 TJ 09 - fish
 rules:
 - MATCH,PROXIES
