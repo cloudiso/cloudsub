@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 RO 01 - fish"
+        "🌐 其他地区 (Other) 01 - fish",
+        "🌐 其他地区 (Other) 02 - fish",
+        "🌐 其他地区 (Other) 03 - fish"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - fish"
+        "🌐 其他地区 (Other) 01 - fish",
+        "🌐 其他地区 (Other) 02 - fish",
+        "🌐 其他地区 (Other) 03 - fish"
       ],
       "url": "https://www.google.com/generate_204"
     },

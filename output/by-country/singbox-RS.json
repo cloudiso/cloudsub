@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - fish",
-        "🇷🇸 RS 02 - fish",
-        "🇷🇸 RS 03 - fish"
+        "🇷🇸 RS 01 - fish"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - fish",
-        "🇷🇸 RS 02 - fish",
-        "🇷🇸 RS 03 - fish"
+        "🇷🇸 RS 01 - fish"
       ],
       "url": "https://www.google.com/generate_204"
     },

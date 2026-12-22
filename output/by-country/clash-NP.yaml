@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇳🇵 NP 02 - fish
   type: vmess
   server: 147.136.86.6
@@ -25,14 +21,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 03 - fish
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - fish
   type: vmess
   server: 147.136.86.8
@@ -57,110 +57,19 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 06 - fish
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 07 - fish
   type: vmess
   server: 147.136.86.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 08 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 09 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 10 - fish
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 11 - fish
-  type: ss
-  server: 147.136.86.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 12 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 13 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 14 - fish
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 15 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 16 - fish
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -180,15 +89,6 @@ proxy-groups:
   - 🇳🇵 NP 05 - fish
   - 🇳🇵 NP 06 - fish
   - 🇳🇵 NP 07 - fish
-  - 🇳🇵 NP 08 - fish
-  - 🇳🇵 NP 09 - fish
-  - 🇳🇵 NP 10 - fish
-  - 🇳🇵 NP 11 - fish
-  - 🇳🇵 NP 12 - fish
-  - 🇳🇵 NP 13 - fish
-  - 🇳🇵 NP 14 - fish
-  - 🇳🇵 NP 15 - fish
-  - 🇳🇵 NP 16 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -201,14 +101,5 @@ proxy-groups:
   - 🇳🇵 NP 05 - fish
   - 🇳🇵 NP 06 - fish
   - 🇳🇵 NP 07 - fish
-  - 🇳🇵 NP 08 - fish
-  - 🇳🇵 NP 09 - fish
-  - 🇳🇵 NP 10 - fish
-  - 🇳🇵 NP 11 - fish
-  - 🇳🇵 NP 12 - fish
-  - 🇳🇵 NP 13 - fish
-  - 🇳🇵 NP 14 - fish
-  - 🇳🇵 NP 15 - fish
-  - 🇳🇵 NP 16 - fish
 rules:
 - MATCH,PROXIES
