@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 03 - fish
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,31 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 05 - fish
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 06 - fish
-  type: ss
-  server: 168.222.66.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 07 - fish
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 08 - fish
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -84,6 +59,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 06 - fish
+  type: ss
+  server: 168.222.66.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 07 - fish
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 08 - fish
+  type: ss
+  server: 206.1.96.242
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 09 - fish
   type: vmess
   server: 168.222.66.17
@@ -95,6 +95,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 10 - fish
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +116,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 07 - fish
   - 🇹🇷 土耳其 (Turkey) 08 - fish
   - 🇹🇷 土耳其 (Turkey) 09 - fish
+  - 🇹🇷 土耳其 (Turkey) 10 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,5 +131,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 07 - fish
   - 🇹🇷 土耳其 (Turkey) 08 - fish
   - 🇹🇷 土耳其 (Turkey) 09 - fish
+  - 🇹🇷 土耳其 (Turkey) 10 - fish
 rules:
 - MATCH,PROXIES

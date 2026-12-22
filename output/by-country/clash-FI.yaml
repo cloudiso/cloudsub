@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - fish
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 02 - fish
-  type: vmess
-  server: 107.149.35.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 107.149.35.6
-- name: 🇫🇮 FI 03 - fish
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -33,14 +15,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 04 - fish
+- name: 🇫🇮 FI 02 - fish
   type: ss
   server: 107.149.35.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇮 FI 05 - fish
+- name: 🇫🇮 FI 03 - fish
   type: vmess
   server: 107.149.35.17
   port: 1270
@@ -50,8 +32,37 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 107.149.35.17
+- name: 🇫🇮 FI 04 - fish
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 107.149.35.17
+- name: 🇫🇮 FI 05 - fish
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 - name: 🇫🇮 FI 06 - fish
+  type: vmess
+  server: 107.149.35.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 107.149.35.6
+- name: 🇫🇮 FI 07 - fish
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -73,6 +84,7 @@ proxy-groups:
   - 🇫🇮 FI 04 - fish
   - 🇫🇮 FI 05 - fish
   - 🇫🇮 FI 06 - fish
+  - 🇫🇮 FI 07 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +96,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - fish
   - 🇫🇮 FI 05 - fish
   - 🇫🇮 FI 06 - fish
+  - 🇫🇮 FI 07 - fish
 rules:
 - MATCH,PROXIES
