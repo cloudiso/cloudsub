@@ -6,34 +6,6 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - fish
   type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ws.holograms.media
-  network: ws
-  ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: ws.holograms.media
-- name: 🌐 其他地区 (Other) 02 - fish
-  type: vless
-  server: 172.67.74.177
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lfk45ky1.zibayeman.com
-- name: 🌐 其他地区 (Other) 03 - fish
-  type: vless
   server: 104.26.14.111
   port: 8443
   uuid: 75689fde-9424-4005-aece-5718bb202b8a
@@ -46,6 +18,89 @@ proxies:
     path: /
     headers:
       Host: lfk45ky1.zibayeman.com
+- name: 🌐 其他地区 (Other) 02 - fish
+  type: vless
+  server: 172.67.145.14
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 03 - fish
+  type: vless
+  server: 188.114.99.0
+  port: 2096
+  uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: drzv20e4uihs.pages.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/07902cac71cb
+    headers:
+      Host: drzv20e4uihs.pages.dev
+- name: 🌐 其他地区 (Other) 04 - fish
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🌐 其他地区 (Other) 05 - fish
+  type: vless
+  server: 104.21.14.232
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 06 - fish
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 07 - fish
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +109,10 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - fish
   - 🌐 其他地区 (Other) 02 - fish
   - 🌐 其他地区 (Other) 03 - fish
+  - 🌐 其他地区 (Other) 04 - fish
+  - 🌐 其他地区 (Other) 05 - fish
+  - 🌐 其他地区 (Other) 06 - fish
+  - 🌐 其他地区 (Other) 07 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +121,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - fish
   - 🌐 其他地区 (Other) 02 - fish
   - 🌐 其他地区 (Other) 03 - fish
+  - 🌐 其他地区 (Other) 04 - fish
+  - 🌐 其他地区 (Other) 05 - fish
+  - 🌐 其他地区 (Other) 06 - fish
+  - 🌐 其他地区 (Other) 07 - fish
 rules:
 - MATCH,PROXIES

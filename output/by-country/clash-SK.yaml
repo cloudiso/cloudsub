@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - fish
   type: vmess
-  server: 178.83.150.8
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,6 +28,35 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 03 - fish
   type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 04 - fish
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇰 SK 05 - fish
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 06 - fish
+  type: vmess
   server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,8 +65,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇸🇰 SK 04 - fish
+  servername: ''
+- name: 🇸🇰 SK 07 - fish
   type: vmess
   server: 178.83.150.6
   port: 11371
@@ -48,16 +77,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 05 - fish
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇰 SK 06 - fish
+- name: 🇸🇰 SK 08 - fish
   type: vmess
-  server: 178.83.150.8
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,7 +87,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +99,8 @@ proxy-groups:
   - 🇸🇰 SK 04 - fish
   - 🇸🇰 SK 05 - fish
   - 🇸🇰 SK 06 - fish
+  - 🇸🇰 SK 07 - fish
+  - 🇸🇰 SK 08 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +112,7 @@ proxy-groups:
   - 🇸🇰 SK 04 - fish
   - 🇸🇰 SK 05 - fish
   - 🇸🇰 SK 06 - fish
+  - 🇸🇰 SK 07 - fish
+  - 🇸🇰 SK 08 - fish
 rules:
 - MATCH,PROXIES

@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - fish
   type: vmess
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,23 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 87.82.206.6
 - name: 🇱🇻 LV 02 - fish
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: chrome
-- name: 🇱🇻 LV 03 - fish
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -38,6 +26,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇱🇻 LV 03 - fish
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 04 - fish
   type: vmess
   server: 87.82.206.17
@@ -48,8 +47,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 05 - fish
+  type: vmess
+  server: 87.82.206.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.8
+- name: 🇱🇻 LV 06 - fish
   type: vmess
   server: 87.82.206.6
   port: 11371
@@ -60,10 +70,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇱🇻 LV 06 - fish
+- name: 🇱🇻 LV 07 - fish
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇱🇻 LV 08 - fish
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -82,6 +103,8 @@ proxy-groups:
   - 🇱🇻 LV 04 - fish
   - 🇱🇻 LV 05 - fish
   - 🇱🇻 LV 06 - fish
+  - 🇱🇻 LV 07 - fish
+  - 🇱🇻 LV 08 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,5 +116,7 @@ proxy-groups:
   - 🇱🇻 LV 04 - fish
   - 🇱🇻 LV 05 - fish
   - 🇱🇻 LV 06 - fish
+  - 🇱🇻 LV 07 - fish
+  - 🇱🇻 LV 08 - fish
 rules:
 - MATCH,PROXIES
