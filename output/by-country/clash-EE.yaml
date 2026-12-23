@@ -16,12 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇪 EE 02 - fish
-  type: ss
-  server: leviko-ee6815.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.197.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇪🇪 EE 03 - fish
   type: vmess
   server: 158.173.197.8
@@ -51,17 +55,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇪 EE 06 - fish
-  type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,7 +65,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - fish
   - 🇪🇪 EE 04 - fish
   - 🇪🇪 EE 05 - fish
-  - 🇪🇪 EE 06 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -83,6 +75,5 @@ proxy-groups:
   - 🇪🇪 EE 03 - fish
   - 🇪🇪 EE 04 - fish
   - 🇪🇪 EE 05 - fish
-  - 🇪🇪 EE 06 - fish
 rules:
 - MATCH,PROXIES
