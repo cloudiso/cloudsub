@@ -5,8 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - fish
+  type: ss
+  server: 141.164.34.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 02 - fish
   type: vmess
-  server: 158.247.225.206
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,16 +22,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 02 - fish
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇰🇷 韩国 (South Korea) 03 - fish
   type: vmess
-  server: 141.164.54.56
+  server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -35,25 +35,36 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 04 - fish
   type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 132.145.80.230
 - name: 🇰🇷 韩国 (South Korea) 05 - fish
+  type: ss
+  server: 158.247.233.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 06 - fish
   type: ss
   server: 141.164.37.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇰🇷 韩国 (South Korea) 06 - fish
+- name: 🇰🇷 韩国 (South Korea) 07 - fish
   type: vmess
-  server: 141.164.34.105
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,20 +72,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.34.105
-- name: 🇰🇷 韩国 (South Korea) 07 - fish
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 08 - fish
   type: vless
   server: 152.69.226.63
@@ -98,7 +96,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.37.134
 - name: 🇰🇷 韩国 (South Korea) 10 - fish
   type: vless
   server: 152.69.226.63
@@ -114,7 +112,40 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 11 - fish
   type: vmess
-  server: 141.164.34.105
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 12 - fish
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 13 - fish
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.233.85
+- name: 🇰🇷 韩国 (South Korea) 14 - fish
+  type: vmess
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -122,8 +153,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 12 - fish
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 15 - fish
   type: vmess
   server: 141.164.54.56
   port: 11371
@@ -134,39 +165,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 13 - fish
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 14 - fish
-  type: vmess
-  server: 158.247.225.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 15 - fish
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇰🇷 韩国 (South Korea) 16 - fish
   type: vmess
   server: 158.247.225.206
@@ -180,31 +178,16 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 17 - fish
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 158.247.225.206
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.54.56
+  servername: 158.247.225.206
 - name: 🇰🇷 韩国 (South Korea) 18 - fish
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 19 - fish
   type: vmess
   server: 141.164.54.56
   port: 11371
@@ -215,17 +198,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇷 韩国 (South Korea) 19 - fish
+  type: ss
+  server: 141.164.54.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇷 韩国 (South Korea) 20 - fish
   type: vmess
-  server: 158.247.233.85
-  port: 11371
+  server: 141.164.34.105
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.233.85
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 21 - fish
   type: vmess
   server: 158.247.233.85
@@ -236,30 +226,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 22 - fish
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 23 - fish
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 24 - fish
+- name: 🇰🇷 韩国 (South Korea) 22 - fish
   type: vmess
   server: 158.247.233.85
   port: 11371
@@ -270,7 +238,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 25 - fish
+- name: 🇰🇷 韩国 (South Korea) 23 - fish
   type: vmess
   server: 158.247.225.206
   port: 1270
@@ -280,7 +248,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 24 - fish
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 25 - fish
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 26 - fish
   type: vmess
   server: 158.247.225.206
@@ -291,103 +281,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.225.206
-- name: 🇰🇷 韩国 (South Korea) 27 - fish
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 28 - fish
-  type: vmess
-  server: 158.247.225.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 29 - fish
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 30 - fish
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 31 - fish
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 32 - fish
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 141.164.37.134
-- name: 🇰🇷 韩国 (South Korea) 33 - fish
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 34 - fish
-  type: ss
-  server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 35 - fish
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -419,15 +313,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 24 - fish
   - 🇰🇷 韩国 (South Korea) 25 - fish
   - 🇰🇷 韩国 (South Korea) 26 - fish
-  - 🇰🇷 韩国 (South Korea) 27 - fish
-  - 🇰🇷 韩国 (South Korea) 28 - fish
-  - 🇰🇷 韩国 (South Korea) 29 - fish
-  - 🇰🇷 韩国 (South Korea) 30 - fish
-  - 🇰🇷 韩国 (South Korea) 31 - fish
-  - 🇰🇷 韩国 (South Korea) 32 - fish
-  - 🇰🇷 韩国 (South Korea) 33 - fish
-  - 🇰🇷 韩国 (South Korea) 34 - fish
-  - 🇰🇷 韩国 (South Korea) 35 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -459,14 +344,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 24 - fish
   - 🇰🇷 韩国 (South Korea) 25 - fish
   - 🇰🇷 韩国 (South Korea) 26 - fish
-  - 🇰🇷 韩国 (South Korea) 27 - fish
-  - 🇰🇷 韩国 (South Korea) 28 - fish
-  - 🇰🇷 韩国 (South Korea) 29 - fish
-  - 🇰🇷 韩国 (South Korea) 30 - fish
-  - 🇰🇷 韩国 (South Korea) 31 - fish
-  - 🇰🇷 韩国 (South Korea) 32 - fish
-  - 🇰🇷 韩国 (South Korea) 33 - fish
-  - 🇰🇷 韩国 (South Korea) 34 - fish
-  - 🇰🇷 韩国 (South Korea) 35 - fish
 rules:
 - MATCH,PROXIES
