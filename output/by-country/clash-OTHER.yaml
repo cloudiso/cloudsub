@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - fish
   type: vless
-  server: 104.21.83.94
+  server: www.hltv.org
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,21 +20,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - fish
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 03 - fish
-  type: vless
-  server: cf.0sm.com
+  server: www.npmjs.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -46,7 +32,37 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 03 - fish
+  type: vmess
+  server: 104.16.231.132
+  port: 443
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: scanned-besides-minute-automation.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    headers:
+      Host: scanned-besides-minute-automation.trycloudflare.com
 - name: 🌐 其他地区 (Other) 04 - fish
+  type: vless
+  server: 104.21.89.251
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 05 - fish
   type: vmess
   server: 188.114.96.3
   port: 8443
@@ -62,23 +78,9 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 05 - fish
-  type: vless
-  server: 104.18.47.36
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 06 - fish
   type: vless
-  server: 104.25.240.209
+  server: 104.17.139.125
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -92,50 +94,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 07 - fish
   type: vless
-  server: 104.25.245.106
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 08 - fish
-  type: vmess
-  server: 188.114.99.137
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 09 - fish
-  type: vless
-  server: 104.18.99.69
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 10 - fish
-  type: vless
-  server: 104.21.89.251
+  server: 104.21.90.210
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -159,9 +118,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - fish
   - 🌐 其他地区 (Other) 06 - fish
   - 🌐 其他地区 (Other) 07 - fish
-  - 🌐 其他地区 (Other) 08 - fish
-  - 🌐 其他地区 (Other) 09 - fish
-  - 🌐 其他地区 (Other) 10 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -174,8 +130,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - fish
   - 🌐 其他地区 (Other) 06 - fish
   - 🌐 其他地区 (Other) 07 - fish
-  - 🌐 其他地区 (Other) 08 - fish
-  - 🌐 其他地区 (Other) 09 - fish
-  - 🌐 其他地区 (Other) 10 - fish
 rules:
 - MATCH,PROXIES
