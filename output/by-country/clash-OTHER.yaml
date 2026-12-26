@@ -20,88 +20,74 @@ proxies:
       Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 02 - fish
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
+      Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 03 - fish
   type: vless
-  server: 104.18.94.107
+  server: 104.16.230.132
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: xx.jimobenpao.com
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: 🌐 其他地区 (Other) 04 - fish
   type: vless
-  server: www.hltv.org
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: xx.jimobenpao.com
+      Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 05 - fish
   type: vless
-  server: 172.67.74.177
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: xx.jimobenpao.com
+      Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 06 - fish
-  type: vless
-  server: www.garmin.com
+  type: vmess
+  server: 172.67.156.116
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 07 - fish
-  type: vless
-  server: 104.16.180.112
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -113,7 +99,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - fish
   - 🌐 其他地区 (Other) 05 - fish
   - 🌐 其他地区 (Other) 06 - fish
-  - 🌐 其他地区 (Other) 07 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -125,6 +110,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - fish
   - 🌐 其他地区 (Other) 05 - fish
   - 🌐 其他地区 (Other) 06 - fish
-  - 🌐 其他地区 (Other) 07 - fish
 rules:
 - MATCH,PROXIES
