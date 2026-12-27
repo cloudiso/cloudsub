@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - fish
-  type: vmess
-  server: 151.244.14.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 02 - fish
   type: vmess
-  server: 151.244.14.8
+  server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -27,12 +23,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 03 - fish
-  type: ss
-  server: 151.244.14.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇾 MY 04 - fish
   type: vmess
   server: 151.244.14.8
@@ -43,25 +43,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.14.8
+  servername: ''
 - name: 🇲🇾 MY 05 - fish
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 06 - fish
   type: ss
   server: 152.233.3.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇾 MY 06 - fish
-  type: vmess
-  server: 151.244.14.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 07 - fish
   type: vmess
   server: 152.233.3.33
@@ -75,7 +71,7 @@ proxies:
   servername: ''
 - name: 🇲🇾 MY 08 - fish
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -86,7 +82,7 @@ proxies:
   servername: ''
 - name: 🇲🇾 MY 09 - fish
   type: vmess
-  server: 151.244.14.17
+  server: 151.244.14.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -94,22 +90,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.244.14.8
 - name: 🇲🇾 MY 10 - fish
-  type: vless
-  server: 172.66.47.45
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wk1.f1w.de5.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wk1.f1w.de5.net
-- name: 🇲🇾 MY 11 - fish
   type: vmess
   server: 152.233.3.33
   port: 1270
@@ -120,13 +102,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 12 - fish
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -142,8 +117,6 @@ proxy-groups:
   - 🇲🇾 MY 08 - fish
   - 🇲🇾 MY 09 - fish
   - 🇲🇾 MY 10 - fish
-  - 🇲🇾 MY 11 - fish
-  - 🇲🇾 MY 12 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -159,7 +132,5 @@ proxy-groups:
   - 🇲🇾 MY 08 - fish
   - 🇲🇾 MY 09 - fish
   - 🇲🇾 MY 10 - fish
-  - 🇲🇾 MY 11 - fish
-  - 🇲🇾 MY 12 - fish
 rules:
 - MATCH,PROXIES
