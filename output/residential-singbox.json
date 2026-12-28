@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 (家宽) - fish",
-        "🇻🇳 VN 02 (家宽) - fish"
+        "🇺🇸 美国 (United States) 01 (家宽) - fish",
+        "🇱🇺 LU 02 (家宽) - fish",
+        "🇯🇵 日本 (Japan) 03 (家宽) - fish",
+        "🇻🇳 VN 04 (家宽) - fish"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 (家宽) - fish",
-        "🇻🇳 VN 02 (家宽) - fish"
+        "🇺🇸 美国 (United States) 01 (家宽) - fish",
+        "🇱🇺 LU 02 (家宽) - fish",
+        "🇯🇵 日本 (Japan) 03 (家宽) - fish",
+        "🇻🇳 VN 04 (家宽) - fish"
       ],
       "url": "https://www.google.com/generate_204"
     },
