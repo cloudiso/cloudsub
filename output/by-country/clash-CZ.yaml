@@ -33,7 +33,34 @@ proxies:
   udp: true
 - name: 🇨🇿 CZ 04 - fish
   type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 05 - fish
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 06 - fish
+  type: vless
   server: 81.2.237.88
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 07 - fish
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -49,6 +76,9 @@ proxy-groups:
   - 🇨🇿 CZ 02 - fish
   - 🇨🇿 CZ 03 - fish
   - 🇨🇿 CZ 04 - fish
+  - 🇨🇿 CZ 05 - fish
+  - 🇨🇿 CZ 06 - fish
+  - 🇨🇿 CZ 07 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +88,8 @@ proxy-groups:
   - 🇨🇿 CZ 02 - fish
   - 🇨🇿 CZ 03 - fish
   - 🇨🇿 CZ 04 - fish
+  - 🇨🇿 CZ 05 - fish
+  - 🇨🇿 CZ 06 - fish
+  - 🇨🇿 CZ 07 - fish
 rules:
 - MATCH,PROXIES
