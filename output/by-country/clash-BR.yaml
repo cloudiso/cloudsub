@@ -6,21 +6,25 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - fish
   type: ss
-  server: 151.244.213.54
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 02 - fish
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.17
 - name: 🇧🇷 BR 03 - fish
   type: ss
-  server: 151.244.213.36
+  server: 151.244.213.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -33,26 +37,26 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 05 - fish
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 06 - fish
   type: vmess
-  server: 103.14.27.207
-  port: 1270
+  server: 151.244.213.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 06 - fish
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇷 BR 07 - fish
   type: ss
-  server: 103.14.27.29
+  server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -69,13 +73,31 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇷 BR 09 - fish
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 10 - fish
+  type: ss
+  server: 103.14.27.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 11 - fish
   type: ss
   server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 10 - fish
+- name: 🇧🇷 BR 12 - fish
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -97,6 +119,8 @@ proxy-groups:
   - 🇧🇷 BR 08 - fish
   - 🇧🇷 BR 09 - fish
   - 🇧🇷 BR 10 - fish
+  - 🇧🇷 BR 11 - fish
+  - 🇧🇷 BR 12 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -112,5 +136,7 @@ proxy-groups:
   - 🇧🇷 BR 08 - fish
   - 🇧🇷 BR 09 - fish
   - 🇧🇷 BR 10 - fish
+  - 🇧🇷 BR 11 - fish
+  - 🇧🇷 BR 12 - fish
 rules:
 - MATCH,PROXIES
