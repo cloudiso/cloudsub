@@ -6,19 +6,8 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - fish
   type: vmess
-  server: 84.75.165.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84.75.165.6
-- name: 🇳🇴 NO 02 - fish
-  type: vmess
-  server: 84.75.165.24
-  port: 11371
+  server: 84.75.165.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,10 +15,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇴 NO 03 - fish
+- name: 🇳🇴 NO 02 - fish
   type: vmess
   server: 84.75.165.17
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 03 - fish
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,8 +50,8 @@ proxies:
   servername: 82.40.51.15
 - name: 🇳🇴 NO 05 - fish
   type: vmess
-  server: 84.75.165.26
-  port: 1270
+  server: 84.75.165.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -69,11 +69,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 84.75.165.6
 - name: 🇳🇴 NO 07 - fish
   type: vmess
-  server: 82.40.51.15
-  port: 11371
+  server: 84.75.165.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,8 +83,8 @@ proxies:
   servername: None
 - name: 🇳🇴 NO 08 - fish
   type: vmess
-  server: 84.75.165.26
-  port: 1270
+  server: 84.75.165.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

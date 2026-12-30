@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - fish
   type: vmess
-  server: 82.110.49.6
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.6
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 02 - fish
   type: vless
   server: aisplay.ais.co.th
@@ -43,6 +43,17 @@ proxies:
       Host: d37bawnvqx75hf.cloudfront.net
 - name: 🇹🇭 TH 04 - fish
   type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 05 - fish
+  type: vmess
   server: 8.213.195.38
   port: 31674
   uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
@@ -56,18 +67,6 @@ proxies:
     path: /111
     headers:
       Host: None
-- name: 🇹🇭 TH 05 - fish
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 - name: 🇹🇭 TH 06 - fish
   type: vmess
   server: 82.110.49.15
@@ -80,16 +79,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 07 - fish
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇹🇭 TH 08 - fish
   type: vmess
   server: 82.110.49.17
@@ -102,6 +102,65 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇹🇭 TH 09 - fish
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.49.6
+- name: 🇹🇭 TH 10 - fish
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇭 TH 11 - fish
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 12 - fish
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 13 - fish
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 14 - fish
   type: vless
   server: 119.59.98.52
   port: 443
@@ -113,39 +172,6 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇹🇭 TH 10 - fish
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 11 - fish
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 12 - fish
-  type: vmess
-  server: 82.110.49.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -163,6 +189,8 @@ proxy-groups:
   - 🇹🇭 TH 10 - fish
   - 🇹🇭 TH 11 - fish
   - 🇹🇭 TH 12 - fish
+  - 🇹🇭 TH 13 - fish
+  - 🇹🇭 TH 14 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -180,5 +208,7 @@ proxy-groups:
   - 🇹🇭 TH 10 - fish
   - 🇹🇭 TH 11 - fish
   - 🇹🇭 TH 12 - fish
+  - 🇹🇭 TH 13 - fish
+  - 🇹🇭 TH 14 - fish
 rules:
 - MATCH,PROXIES
