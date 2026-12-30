@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - fish",
-        "🇮🇷 IR 02 - fish"
+        "🇬🇷 GR 01 - fish",
+        "🇬🇷 GR 02 - fish",
+        "🇬🇷 GR 03 - fish",
+        "🇬🇷 GR 04 - fish",
+        "🇬🇷 GR 05 - fish"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - fish",
-        "🇮🇷 IR 02 - fish"
+        "🇬🇷 GR 01 - fish",
+        "🇬🇷 GR 02 - fish",
+        "🇬🇷 GR 03 - fish",
+        "🇬🇷 GR 04 - fish",
+        "🇬🇷 GR 05 - fish"
       ],
       "url": "https://www.google.com/generate_204"
     },

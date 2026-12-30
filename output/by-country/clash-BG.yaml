@@ -21,8 +21,63 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.15
+  servername: None
 - name: 🇧🇬 BG 03 - fish
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.15
+- name: 🇧🇬 BG 04 - fish
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 05 - fish
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 06 - fish
+  type: vmess
+  server: 82.22.99.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇬 BG 07 - fish
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 08 - fish
   type: vmess
   server: 82.22.99.17
   port: 1270
@@ -41,6 +96,11 @@ proxy-groups:
   - 🇧🇬 BG 01 - fish
   - 🇧🇬 BG 02 - fish
   - 🇧🇬 BG 03 - fish
+  - 🇧🇬 BG 04 - fish
+  - 🇧🇬 BG 05 - fish
+  - 🇧🇬 BG 06 - fish
+  - 🇧🇬 BG 07 - fish
+  - 🇧🇬 BG 08 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +109,10 @@ proxy-groups:
   - 🇧🇬 BG 01 - fish
   - 🇧🇬 BG 02 - fish
   - 🇧🇬 BG 03 - fish
+  - 🇧🇬 BG 04 - fish
+  - 🇧🇬 BG 05 - fish
+  - 🇧🇬 BG 06 - fish
+  - 🇧🇬 BG 07 - fish
+  - 🇧🇬 BG 08 - fish
 rules:
 - MATCH,PROXIES
