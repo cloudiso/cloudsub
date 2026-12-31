@@ -6,9 +6,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - fish",
-        "🇺🇸 美国 (United States) 02 (家宽) - fish",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - fish",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - fish",
+        "🇯🇵 日本 (Japan) 02 (家宽) - fish",
+        "🇺🇸 美国 (United States) 03 (家宽) - fish",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - fish"
       ]
     },
@@ -16,9 +16,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - fish",
-        "🇺🇸 美国 (United States) 02 (家宽) - fish",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - fish",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - fish",
+        "🇯🇵 日本 (Japan) 02 (家宽) - fish",
+        "🇺🇸 美国 (United States) 03 (家宽) - fish",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - fish"
       ],
       "url": "https://www.google.com/generate_204"
