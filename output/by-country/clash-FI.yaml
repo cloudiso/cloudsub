@@ -22,7 +22,7 @@ proxies:
   udp: true
 - name: 🇫🇮 FI 03 - fish
   type: vmess
-  server: 107.149.35.6
+  server: 107.149.35.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -33,6 +33,17 @@ proxies:
   servername: ''
 - name: 🇫🇮 FI 04 - fish
   type: vmess
+  server: 107.149.35.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 05 - fish
+  type: vmess
   server: 107.149.35.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -42,7 +53,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇮 FI 05 - fish
+- name: 🇫🇮 FI 06 - fish
   type: vless
   server: s.vnexjet.ir
   port: 9443
@@ -51,7 +62,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: s.vnexjet.ir
-- name: 🇫🇮 FI 06 - fish
+- name: 🇫🇮 FI 07 - fish
   type: vless
   server: f-input-1.kryvento.ir
   port: 443
@@ -71,6 +82,7 @@ proxy-groups:
   - 🇫🇮 FI 04 - fish
   - 🇫🇮 FI 05 - fish
   - 🇫🇮 FI 06 - fish
+  - 🇫🇮 FI 07 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +94,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - fish
   - 🇫🇮 FI 05 - fish
   - 🇫🇮 FI 06 - fish
+  - 🇫🇮 FI 07 - fish
 rules:
 - MATCH,PROXIES

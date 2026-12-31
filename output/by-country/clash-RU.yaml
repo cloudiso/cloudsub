@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - fish
   type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 02 - fish
-  type: vless
   server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -32,28 +18,28 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 03 - fish
+- name: 🇷🇺 俄罗斯 (Russia) 02 - fish
   type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: 104.16.219.230
+  port: 8443
+  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
+  servername: worker3.harijo3330.workers.dev
   network: ws
   ws-opts:
-    path: /session-ws
+    path: /HGCmKaXbRNqpZqMv
     headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 04 - fish
+      Host: worker3.harijo3330.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 03 - fish
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - fish
+- name: 🇷🇺 俄罗斯 (Russia) 04 - fish
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -67,21 +53,56 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 06 - fish
+- name: 🇷🇺 俄罗斯 (Russia) 05 - fish
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 06 - fish
+  type: vless
+  server: 172.66.44.124
+  port: 8443
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
 - name: 🇷🇺 俄罗斯 (Russia) 07 - fish
-  type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 08 - fish
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 09 - fish
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -101,6 +122,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - fish
   - 🇷🇺 俄罗斯 (Russia) 07 - fish
   - 🇷🇺 俄罗斯 (Russia) 08 - fish
+  - 🇷🇺 俄罗斯 (Russia) 09 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,5 +136,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - fish
   - 🇷🇺 俄罗斯 (Russia) 07 - fish
   - 🇷🇺 俄罗斯 (Russia) 08 - fish
+  - 🇷🇺 俄罗斯 (Russia) 09 - fish
 rules:
 - MATCH,PROXIES

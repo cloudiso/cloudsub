@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 79.176.255.15
 - name: 🇮🇱 IL 03 - fish
   type: vmess
   server: 79.176.255.15
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 79.176.255.15
+  servername: None
 - name: 🇮🇱 IL 04 - fish
   type: ss
   server: 79.176.255.18
