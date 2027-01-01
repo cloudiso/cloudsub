@@ -16,12 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 02 - fish
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 03 - fish
   type: vmess
   server: 95.134.118.8
@@ -43,22 +47,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 05 - fish
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 05 - fish
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇱🇰 LK 06 - fish
   type: vmess
-  server: 95.134.118.6
-  port: 11371
+  server: 95.134.118.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,7 +83,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 09 - fish
   type: vmess
   server: 95.134.118.8
@@ -94,11 +94,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 10 - fish
   type: vmess
-  server: 95.134.118.17
-  port: 1270
+  server: 95.134.118.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -108,7 +108,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 11 - fish
   type: vmess
-  server: 95.134.118.17
+  server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -138,11 +138,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 14 - fish
   type: vmess
-  server: 95.134.118.6
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -161,17 +161,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 16 - fish
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -192,7 +181,6 @@ proxy-groups:
   - 🇱🇰 LK 13 - fish
   - 🇱🇰 LK 14 - fish
   - 🇱🇰 LK 15 - fish
-  - 🇱🇰 LK 16 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -213,6 +201,5 @@ proxy-groups:
   - 🇱🇰 LK 13 - fish
   - 🇱🇰 LK 14 - fish
   - 🇱🇰 LK 15 - fish
-  - 🇱🇰 LK 16 - fish
 rules:
 - MATCH,PROXIES

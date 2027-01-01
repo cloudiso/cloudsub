@@ -6,18 +6,7 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - fish
   type: vmess
-  server: 84.75.165.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 02 - fish
-  type: vmess
-  server: 82.40.51.17
+  server: 84.75.165.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,10 +14,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.40.51.17
+  servername: None
+- name: 🇳🇴 NO 02 - fish
+  type: vmess
+  server: 84.75.165.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇳🇴 NO 03 - fish
   type: vmess
-  server: 84.75.165.26
+  server: 82.40.51.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,7 +39,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 04 - fish
   type: vmess
-  server: 82.40.51.15
+  server: 82.40.51.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -47,10 +47,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇴 NO 05 - fish
   type: vmess
-  server: 82.40.51.17
+  server: 84.75.165.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,40 +61,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 06 - fish
   type: vmess
-  server: 217.79.117.20
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.79.117.20
-- name: 🇳🇴 NO 07 - fish
-  type: vmess
-  server: 84.75.165.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 08 - fish
-  type: vmess
-  server: 217.79.117.20
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 09 - fish
-  type: vmess
-  server: 84.75.165.6
+  server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -114,9 +81,6 @@ proxy-groups:
   - 🇳🇴 NO 04 - fish
   - 🇳🇴 NO 05 - fish
   - 🇳🇴 NO 06 - fish
-  - 🇳🇴 NO 07 - fish
-  - 🇳🇴 NO 08 - fish
-  - 🇳🇴 NO 09 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -128,8 +92,5 @@ proxy-groups:
   - 🇳🇴 NO 04 - fish
   - 🇳🇴 NO 05 - fish
   - 🇳🇴 NO 06 - fish
-  - 🇳🇴 NO 07 - fish
-  - 🇳🇴 NO 08 - fish
-  - 🇳🇴 NO 09 - fish
 rules:
 - MATCH,PROXIES
