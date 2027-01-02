@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - fish
   type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 02 - fish
+  type: vmess
   server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,9 +26,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 02 - fish
+- name: 🇹🇭 TH 03 - fish
   type: vmess
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,8 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇹🇭 TH 03 - fish
+  servername: ''
+- name: 🇹🇭 TH 04 - fish
   type: vmess
   server: 82.110.49.6
   port: 11371
@@ -37,29 +48,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.49.6
-- name: 🇹🇭 TH 04 - fish
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇹🇭 TH 05 - fish
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 06 - fish
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -80,7 +69,6 @@ proxy-groups:
   - 🇹🇭 TH 03 - fish
   - 🇹🇭 TH 04 - fish
   - 🇹🇭 TH 05 - fish
-  - 🇹🇭 TH 06 - fish
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +79,5 @@ proxy-groups:
   - 🇹🇭 TH 03 - fish
   - 🇹🇭 TH 04 - fish
   - 🇹🇭 TH 05 - fish
-  - 🇹🇭 TH 06 - fish
 rules:
 - MATCH,PROXIES
